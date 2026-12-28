@@ -1513,7 +1513,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "laravel-agi"
+name = "laravel-agi-rust"
 version = "0.1.0"
 dependencies = [
  "form_urlencoded",

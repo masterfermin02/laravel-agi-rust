@@ -1,5 +1,5 @@
 [package]
-name = "laravel-agi"
+name = "laravel-agi-rust"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -11,6 +11,9 @@ readme = "README.md"
 keywords = ["laravel", "asterisk", "agi", "fastagi", "ami"]
 categories = ["network-programming", "asynchronous"]
 include = ["/src/", "/tests/", "/README.md", "/LICENSE.md", "/CHANGELOG.md"]
+
+[lib]
+name = "laravel_agi"
 
 [dependencies]
 form_urlencoded = "1.2"

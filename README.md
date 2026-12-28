@@ -15,12 +15,11 @@ Build Asterisk telephony applications with [Laravel for Rust](https://github.com
 
 ## Installation
 
-The package isn't on crates.io yet, so add it from Git:
-
-```toml
-[dependencies]
-laravel-agi = { git = "https://github.com/masterfermin02/laravel-agi-rust" }
+```shell
+cargo add laravel-agi-rust
 ```
+
+In your code, the crate is called `laravel_agi`.
 
 Then add its service provider, and your scripts, in `src/app.rs`:
 
