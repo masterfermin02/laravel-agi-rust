@@ -1,0 +1,33 @@
+[package]
+name = "laravel-agi"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+authors = ["Fermin Perdomo"]
+description = "Build Asterisk AGI, FastAGI and AMI applications with Laravel for Rust"
+license = "MIT"
+repository = "https://github.com/masterfermin02/laravel-agi-rust"
+readme = "README.md"
+keywords = ["laravel", "asterisk", "agi", "fastagi", "ami"]
+categories = ["network-programming", "asynchronous"]
+include = ["/src/", "/tests/", "/README.md", "/LICENSE.md", "/CHANGELOG.md"]
+
+[dependencies]
+form_urlencoded = "1.2"
+laravel = { package = "laravel-rust", version = ">=0.4.0, <1.0", default-features = false }
+md-5 = "0.10"
+spatie-laravel-package-tools = ">=0.1.10, <1.0"
+thiserror = "2"
+tokio = { version = "1.40", features = ["io-std", "io-util", "macros", "net", "rt", "sync", "time"] }
+tracing = "0.1"
+
+[dev-dependencies]
+tokio = { version = "1.40", features = ["rt-multi-thread"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+missing_debug_implementations = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
